@@ -49,7 +49,127 @@ const THEMES = [
   "Une chanson calme pour discuter jusqu'à 2 h du matin",
   "Une chanson qui passe dans les mariages",
   "Une chanson que tu voudrais écouter avec moi en vrai",
+  "Une chanson qui te fait sourire tout seul",
+  "La première chanson que tu as aimée très fort",
+  "Une chanson que tu écoutes quand tu es amoureux",
+  "Une chanson pour te calmer quand tu es énervé",
+  "Une chanson que tu avais honte d'aimer au collège",
+  "Une chanson pour faire le ménage",
+  "Une chanson que tu connais grâce à un ami",
+  "Une chanson que tu connais grâce à ta famille",
+  "Une chanson qui te rappelle un voyage",
+  "Une chanson qui te rappelle les vacances au bled",
+  "Une chanson qui te rappelle l'école",
+  "Une chanson pour un trajet en train",
+  "Une chanson pour un long vol en avion",
+  "La chanson que tu mettrais en venant me chercher à l'aéroport",
+  "Une chanson pour notre première balade",
+  "Une chanson pour un café au soleil",
+  "Une chanson pour une soirée à Sidi Bou Saïd",
+  "Une chanson pour une nuit à Paris",
+  "Une chanson qui sent l'été",
+  "Une chanson qui sent l'hiver",
+  "Une chanson pour regarder les étoiles",
+  "Une chanson pour un lever de soleil",
+  "Une chanson pour un coucher de soleil",
+  "Une chanson à écouter les yeux fermés",
+  "Une chanson à écouter très fort",
+  "Une chanson à écouter au casque",
+  "Une chanson dont tu adores l'intro",
+  "Une chanson dont tu adores le refrain",
+  "Une chanson avec une voix qui te bouleverse",
+  "Une chanson sans paroles",
+  "Une chanson avec un piano magnifique",
+  "Une chanson avec une guitare que tu adores",
+  "Une chanson avec de l'oud ou du qanun",
+  "Une vieille chanson que tu trouves encore parfaite",
+  "Une chanson sortie avant ta naissance",
+  "Une chanson sortie l'année de ta naissance",
+  "Une chanson sortie cette année",
+  "Un classique tunisien",
+  "Un morceau de rap tunisien",
+  "Un morceau de rap français",
+  "Une chanson de Fairouz ou d'Oum Kalthoum",
+  "Une chanson de raï",
+  "Une chanson de mezoued pour faire la fête",
+  "Une chanson en anglais que tu chantes n'importe comment",
+  "Une chanson dans une langue que tu ne parles pas",
+  "Une chanson japonaise",
+  "Une chanson coréenne",
+  "Une chanson en espagnol ou en italien",
+  "Un ending d'anime qui te rend triste",
+  "La meilleure musique de combat dans un anime",
+  "L'opening de ton anime préféré",
+  "Une musique de jeu vidéo",
+  "Une musique de film qui te fait pleurer",
+  "Le générique de dessin animé de ton enfance",
+  "Une chanson de Disney que tu connais par cœur",
+  "La chanson que tu voudrais dans le film de ta vie",
+  "La chanson de ton entrée si tu étais catcheur",
+  "La chanson que tu mettrais avant un gros match",
+  "La chanson que tu chantes sous la douche",
+  "Ta chanson de karaoké",
+  "La chanson la plus drôle que tu connais",
+  "La pire chanson que tu aimes quand même",
+  "Une chanson que tout le monde adore sauf toi",
+  "Une chanson que tu ne peux plus écouter sans penser à quelqu'un",
+  "Une chanson que tu aurais aimé écrire",
+  "Une chanson qui dit ce que tu n'arrives pas à dire",
+  "Une chanson qui t'a aidé dans un moment difficile",
+  "Une chanson qui te donne du courage",
+  "Une chanson qui te donne envie de tout recommencer",
+  "Une chanson qui parle de la distance",
+  "Une chanson qui parle d'une rencontre",
+  "Une chanson qui parle d'amitié",
+  "Une chanson qui parle de la famille",
+  "Une chanson qui parle de rêves",
+  "Une chanson qui parle de la nuit",
+  "Une chanson qui parle de la mer",
+  "Une chanson avec une couleur dans le titre",
+  "Une chanson avec une ville dans le titre",
+  "Une chanson avec un prénom dans le titre",
+  "Une chanson avec un chiffre dans le titre",
+  "Une chanson avec un seul mot dans le titre",
+  "Une chanson qui commence par la première lettre de mon prénom",
+  "L'artiste que tu voudrais voir en concert avec moi",
+  "Un artiste que personne ne connaît assez",
+  "La chanson que tu as le plus écoutée de ta vie",
+  "Une chanson que tu as découverte par hasard",
+  "Une chanson que tu mettrais dans une capsule temporelle",
+  "Une chanson qui décrit ta semaine",
+  "Une chanson qui décrit ton humeur là, tout de suite",
+  "Une chanson que tu crois que je vais adorer",
+  "Une chanson que tu crois que je vais détester",
+  "Une chanson à me faire écouter avant de dormir",
+  "Une chanson à me faire écouter au réveil",
 ];
+
+// Mélangés entre eux, ces deux morceaux donnent encore 1000 thèmes
+const GENRES = [
+  "douce", "qui bouge", "joyeuse", "romantique", "mélancolique", "tunisienne", "française",
+  "en arabe", "en anglais", "d'anime", "de rap", "très connue", "que personne ne connaît",
+  "des années 90", "des années 2000", "toute récente", "un peu kitsch", "qui fait rêver",
+  "acoustique", "pleine d'énergie", "de film", "à chanter à deux", "un peu folle", "nostalgique",
+  "avec une belle voix",
+];
+const MOMENTS = [
+  "pour cuisiner à deux", "pour un dimanche matin", "pour rentrer tard le soir",
+  "pour une journée de pluie", "pour un road trip", "pour la plage", "pour un petit déjeuner",
+  "pour réviser ou travailler", "pour faire du sport", "pour se réconcilier",
+  "pour un premier rendez-vous", "pour une soirée tranquille", "pour danser n'importe comment",
+  "pour attendre le bus", "pour marcher en ville", "pour un lundi difficile",
+  "pour fêter une bonne nouvelle", "pour un appel de trois heures", "pour une nuit d'été",
+  "pour rester sous la couette", "pour un pique-nique", "pour les soirs de Ramadan en famille",
+  "pour un anniversaire", "pour compter les jours avant de se voir", "pour nos retrouvailles",
+  "pour se motiver", "pour penser à rien", "pour un goûter", "pour décorer la maison",
+  "pour un trajet en taxi", "pour regarder par la fenêtre", "pour une soirée entre amis",
+  "pour un jour de neige", "pour ranger sa chambre", "pour un thé à la menthe",
+  "pour jouer à la chkobba", "pour se préparer avant de sortir", "pour finir la journée",
+  "pour un moment de flemme", "pour s'envoyer un vocal chanté",
+];
+const MELANGES = 10000; // les numéros des thèmes mélangés commencent ici
+const NB_MELANGES = GENRES.length * MOMENTS.length;
+const PERSO = "perso:"; // thème écrit par l'un de vous : « perso:<membre>:<texte> »
 
 // ------------------------------------------------------------ Base de données
 
@@ -163,18 +283,40 @@ const champ = (custom_id, label, options = {}) =>
 const formulaire = (custom_id, title, ...components) =>
   json({ type: 9, data: { custom_id, title, components } });
 
+export function nomTheme(theme) {
+  if (typeof theme === "string" && theme.startsWith(PERSO)) {
+    return uneLigne(theme.slice(theme.indexOf(":", PERSO.length) + 1));
+  }
+  if (theme < MELANGES) return THEMES[theme];
+  const n = theme - MELANGES;
+  return `Une chanson ${GENRES[n % GENRES.length]} ${MOMENTS[Math.floor(n / GENRES.length)]}`;
+}
+
+/** Précise qui a inventé le thème, si c'est l'un de vous. */
+const inventePar = (theme) => (typeof theme === "string" && theme.startsWith(PERSO)
+  ? `\n-# ✍️ inventé par <@${theme.split(":")[1]}>` : "");
+
+/** Tire un thème jamais sorti : les écrits à la main d'abord deux fois sur trois. */
+function tirerTheme(deja) {
+  const neufs = (debut, nombre) => Array.from({ length: nombre }, (_, n) => debut + n)
+    .filter((n) => !deja.has(n));
+  const mains = neufs(0, THEMES.length);
+  const melanges = neufs(MELANGES, NB_MELANGES);
+  let choix = Math.random() < 2 / 3 ? mains : melanges;
+  if (!choix.length) choix = mains.length ? mains : melanges;
+  if (!choix.length) choix = THEMES.map((_, n) => n);
+  return choix[Math.floor(Math.random() * choix.length)];
+}
+
 async function mancheEnCours(env, serveur) {
   const manche = await premier(env,
     "SELECT * FROM manches WHERE serveur=? AND theme IS NOT NULL AND revelee=0 ORDER BY id LIMIT 1",
     serveur);
   if (manche) return manche;
-  // Un thème jamais tiré si possible, sinon n'importe lequel
   const deja = new Set((await tous(env,
     "SELECT theme FROM manches WHERE serveur=? AND theme IS NOT NULL", serveur)).map((m) => m.theme));
-  const neufs = THEMES.map((_, n) => n).filter((n) => !deja.has(n));
-  const choix = neufs.length ? neufs : THEMES.map((_, n) => n);
   return premier(env, "INSERT INTO manches (serveur, theme) VALUES (?,?) RETURNING *",
-    serveur, choix[Math.floor(Math.random() * choix.length)]);
+    serveur, tirerTheme(deja));
 }
 
 async function cartePlatine(env, serveur, origine) {
@@ -185,7 +327,7 @@ async function cartePlatine(env, serveur, origine) {
   const { playlist } = await premier(env,
     "SELECT playlist FROM platines WHERE serveur=?", serveur) || { playlist: "" };
   const etat = [
-    `-# 🎲 Le thème du moment\n## « ${THEMES[manche.theme]} »`,
+    `-# 🎲 Le thème du moment\n## « ${nomTheme(manche.theme)} »${inventePar(manche.theme)}`,
     choix ? `🤫 <@${choix.membre}> a choisi sa chanson… on attend l'autre !`
       : "Choisissez chacun une chanson en secret. Je révèle quand vous avez choisi tous les deux.",
   ];
@@ -213,7 +355,8 @@ async function cartePlatine(env, serveur, origine) {
     ...(bilan.length ? [trait(), texte(bilan.join("\n"))] : []),
     trait(),
     ligne(bouton("chercher:secret", 3, "Ma chanson secrète", "🤫"),
-      bouton("theme", 2, "Autre thème", "🎲")),
+      bouton("theme", 2, "Autre thème", "🎲"),
+      bouton("inventer", 2, "Inventer un thème", "✍️")),
     ligne(bouton("chercher:direct", 1, "Te faire écouter un truc", "💿"), ...bas)));
 }
 
@@ -239,7 +382,7 @@ async function carteManche(env, manche) {
   });
   const titre = manche.theme === null
     ? "## 💿 Écoute ça !"
-    : `-# 🎲 Chansons révélées\n## « ${THEMES[manche.theme]} »`;
+    : `-# 🎲 Chansons révélées\n## « ${nomTheme(manche.theme)} »${inventePar(manche.theme)}`;
   return carte(cadre(manche.theme === null ? LAVANDE : ROSE,
     texte(titre), ...blocs, trait(),
     texte("-# Écoute la chanson de l'autre, puis donne ton avis avec 😍 😊 ou 🙃")));
@@ -442,6 +585,25 @@ async function repondre(i, env, ctx, origine) {
         `UPDATE manches SET revelee=1 WHERE id=?
          AND NOT EXISTS (SELECT 1 FROM chansons WHERE manche=manches.id)`, manche.id);
       if (!meta.changes) return dire("L'un de vous a déjà choisi sa chanson, on garde ce thème 😉");
+      return remplacer(await cartePlatine(env, i.guild_id, origine));
+    }
+
+    case "inventer": {
+      if (i.type === 3) {
+        return formulaire("inventer", "Inventer un thème",
+          champ("theme", "Ton thème", {
+            max_length: 120, placeholder: "Ex : une chanson pour notre premier couscous",
+          }));
+      }
+      if (!champs.theme) return dire("Il me faut un thème.");
+      const manche = await mancheEnCours(env, i.guild_id);
+      const { meta } = await executer(env,
+        `UPDATE manches SET theme=? WHERE id=? AND revelee=0
+         AND NOT EXISTS (SELECT 1 FROM chansons WHERE manche=manches.id)`,
+        `${PERSO}${moi}:${champs.theme}`, manche.id);
+      if (!meta.changes) {
+        return dire("L'un de vous a déjà choisi sa chanson. Garde ton idée pour le prochain thème 😉");
+      }
       return remplacer(await cartePlatine(env, i.guild_id, origine));
     }
 
